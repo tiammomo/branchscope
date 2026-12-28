@@ -24,9 +24,10 @@ func remoteFixture(t *testing.T) (*fixture, *fixture, string) {
 	base := local.commit("base")
 	bare := filepath.Join(t.TempDir(), "remote 仓库.git")
 	local.git("init", "--bare", "--template=", "--initial-branch=main", bare)
+	// Seed the bare fixture before naming it so Git cannot populate origin/main on push.
+	local.transfer("push", bare, "main:main")
 	local.git("remote", "add", "origin", bare)
 	other.git("remote", "add", "origin", bare)
-	local.transfer("push", bare, "main:main")
 	other.transfer("fetch", "origin")
 	other.git("reset", "--hard", base)
 	t.Setenv("GITDESK_REMOTE_REPO", local.dir)
