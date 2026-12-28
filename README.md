@@ -1,5 +1,7 @@
 # BranchScope · Git 版本管理
 
+**[用户使用指南](docs/USER_GUIDE.md)** · [沿着分支找到支付查询接口](docs/USER_GUIDE.md#沿着分支找到支付查询接口) · [常见问题](docs/USER_GUIDE.md#常见问题排查)
+
 浏览本地仓库的提交记录、文件差异与分支，预览操作后再执行。
 
 ![BranchScope 界面](docs/preview.png)

@@ -1,5 +1,7 @@
 # BranchScope 操作指南
 
+[返回 BranchScope 用户使用指南](USER_GUIDE.md)
+
 > [BranchScope 使用说明](../README.md)
 >
 > 在 BranchScope 完整版打开 BranchScope，输入可信工作区根目录并确认。取消选择后可使用离线示例。只有明确打开本机仓库时才会读取 Git 数据。
